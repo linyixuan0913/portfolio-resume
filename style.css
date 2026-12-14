@@ -19,8 +19,8 @@ html {
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
-  background: var(--bg);
-  color: var(--ink);
+  background: #0f172a;
+  color: #f8fafc;
   line-height: 1.65;
 }
 
