@@ -26,7 +26,7 @@
         <p class="subtitle">輔仁大學醫學資訊學士學位學程|大一學生</p>
         <p class="intro">HTML & CSS、Git & GitHub、Jupyter。</p>
         <ul class="contacts">
-          <li>Email：<a href="mailto:linyixuan0913@mail.com">example@mail.com</a></li>
+          <li>Email：<a href="mailto:linyixuan0913@mail.com">example@mail.com</a></li><button id="copy-email-btn" type="button" style="margin-left: 8px; padding: 4px 10px; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer;">複製 Email</button>
           <li>GitHub：<a href="https://github.com/linyixuan0913" target="_blank" rel="noopener">github.com/你的帳號</a></li>
         </ul>
       </div>
@@ -99,5 +99,15 @@
   <footer class="site-footer">
     <p>© 2026 林依璇</p>
   </footer>
+<script>
+  const copyBtn = document.getElementById('copy-email-btn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('你的Email');
+      copyBtn.textContent = '已複製！';
+      setTimeout(() => { copyBtn.textContent = '複製 Email'; }, 2000);
+    });
+  }
+</script>
 </body>
 </html>
