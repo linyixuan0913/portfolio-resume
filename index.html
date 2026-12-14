@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>個人簡歷｜Single Page Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#profile" class="logo">My Portfolio</a>
+    <nav class="nav">
+      <a href="#profile">關於我</a>
+      <a href="#skills">技能</a>
+      <a href="#experience">經歷</a>
+      <a href="#projects">作品集</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 個人資訊區塊 -->
+    <section id="profile" class="panel profile">
+      <img src="https://via.placeholder.com/140" alt="個人照片示意圖" class="avatar" />
+      <div class="profile-text">
+        <h1>林依璇</h1>
+        <p class="subtitle">輔仁大學醫學資訊學系|大一學生</p>
+        <p class="intro">HTML & CSS、Git & GitHub、Jupyter。</p>
+        <ul class="contacts">
+          <li>Email：<a href="mailto:linyixuan0913@mail.com">example@mail.com</a></li>
+          <li>GitHub：<a href="https://github.com/linyixuan0913" target="_blank" rel="noopener">github.com/你的帳號</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 技能展示區（至少 3 項） -->
+    <section id="skills" class="panel">
+      <h2>技能展示</h2>
+      <div class="skill-bars">
+        <div class="skill-row">
+          <div class="skill-meta"><span>HTML / CSS / RWD</span><span>80%</span></div>
+          <div class="track"><div class="fill" style="width: 80%;"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta"><span>Git & GitHub</span><span>75%</span></div>
+          <div class="track"><div class="fill" style="width: 75%;"></div></div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-meta"><span>資料分析與程式邏輯</span><span>70%</span></div>
+          <div class="track"><div class="fill" style="width: 70%;"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 工作／經歷時間軸（至少 3 項） -->
+    <section id="experience" class="panel">
+      <h2>學習與經歷時間軸</h2>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="tl-date">2026 - 現在</span>
+          <h3>大學課程與專題實作</h3>
+          <p>學習程式設計、網頁開發與版本控制工具，完成個人履歷與課程練習。</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2025</span>
+          <h3>社團與活動參與</h3>
+          <p>高二擔任學生會幹部，參加愛狗社</p>
+        </article>
+        <article class="tl-item">
+          <span class="tl-date">2024</span>
+          <h3>高中資訊架站專題</h3>
+          <p>完成專題製作與資料彙整，建立自主查資料與除錯習慣。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 專案作品集展示（卡片式，至少 3 項：名稱、簡介、角色分工） -->
+    <section id="projects" class="panel">
+      <h2>專案作品集</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>個人簡歷單頁網站</h3>
+          <p>具備響應式版面、錨點平滑捲動與 hover 動畫的個人履歷網頁。</p>
+          <p class="role">角色分工：獨立設計、切版與 Git 流程管理</p>
+        </article>
+        <article class="card">
+          <h3>互動式計算機網頁</h3>
+          <p>使用 HTML、CSS 與 JavaScript 製作的基礎四則運算網頁小工具，支援按鈕點擊輸入與即時計算顯示。</p>
+          <p class="role">角色分工：獨立完成版面切版、運算邏輯實作與 GitHub Pages 部署。</p>
+        </article>
+        <article class="card">
+          <h3>醫療科技展參訪與筆記整理</h3>
+          <p>整理智慧醫療與遠距照護展區觀察重點，彙整臨床流程應用與數位健康概念筆記。</p>
+          <p class="role">角色分工：展區觀察記錄、重點整理與心得撰寫</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 林依璇</p>
+  </footer>
+</body>
+</html>
