@@ -19,7 +19,7 @@ html {
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
-  background: var(--bg);
+  background: #ffff00;
   color: var(--ink);
   line-height: 1.65;
 }
