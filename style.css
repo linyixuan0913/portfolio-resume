@@ -166,7 +166,7 @@ main {
 
 .card {
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 1.15rem;
   background: #fff;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
